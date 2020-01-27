@@ -9,7 +9,7 @@ With this Magnetic Poetry application, users will be able to:
 - Select different themes to generate a new set of thematic word tiles
 
 ## Wireframes:
-![](js-proposal-wireframe.jpg)
+![](https://github.com/sparklerfish/JSMagneticPoetry/blob/master/js-proposal-wireframe.jpg?raw=true)
 
 ## Architecture and Technologies:
 This project will be implemented with the following technologies:
